@@ -23,21 +23,26 @@ class ViewController: UIViewController {
         
     }
 
-    @IBAction func unwindToVC(for unwindSegue: UIStoryboardSegue) {}
+    @IBAction func unwindToVC(for unwindSegue: UIStoryboardSegue) { }
     
     @IBAction func toTheSecond(_ sender: Any) {
 //        let sbd = UIStoryboard(name: "Main", bundle: nil)
 //        let vc = sbd.instantiateViewController(withIdentifier: "\(SecondViewController.self)")
 //        navigationController?.pushViewController(vc, animated: true)
 //        show(vc, sender: nil)
+//        present(vc, animated: true) { print("Hello World!") }
         
-//        present(vc, animated: true) {
-//            print("Hello World!")
-//        }
+//        ChangeScene.to(selfVC: self,
+//                       targetSbdName: "Main",
+//                       targetVCname: "\(SecondViewController.self)")
+//        ChangeScene.to(selfVC: self,
+//                       targetSbdName: "Sub",
+//                       targetVCname: "\(ThirdViewController.self)")
         
-//        ChangeScene.to(selfVC: self, targetSbdName: "Main", targetVCname: "\(SecondViewController.self)")
-        ChangeScene.to(selfVC: self, targetSbdName: "Sub", targetVCname: "\(ThirdViewController.self)")
-//        ChangeScene.to(selfVC: self, targetSbdName: "Sub")
+//        ChangeScene.to(selfVC: self,
+//                       targetSbdName: "Sub")
+        
+        ChangeScene.addPresentAnim_push(selfVC: self)
         
     }
     
